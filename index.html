@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Responsive Gallery</title>
+  <style>
+    .gallery { display: flex; flex-wrap: wrap; gap: 10px; padding: 20px; }
+    .gallery img { max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    @media (min-width: 600px) { .gallery img { width: calc(50% - 10px); } }
+    @media (min-width: 900px) { .gallery img { width: calc(33.333% - 10px); } }
+  </style>
+</head>
+<body>
+  <h1 style="text-align:center;">Responsive Image Gallery</h1>
+  <div class="gallery">
+    <img src="https://via.placeholder.com/400x300?text=Photo+1" alt="1">
+    <img src="https://via.placeholder.com/400x300?text=Photo+2" alt="2">
+    <img src="https://via.placeholder.com/400x300?text=Photo+3" alt="3">
+    <img src="https://via.placeholder.com/400x300?text=Photo+4" alt="4">
+    <img src="https://via.placeholder.com/400x300?text=Photo+5" alt="5">
+    <img src="https://via.placeholder.com/400x300?text=Photo+6" alt="6">
+  </div>
+</body>
+</html>
